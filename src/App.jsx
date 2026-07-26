@@ -1,6 +1,8 @@
+import Temp from './temp';
 function App(){
+
   return( 
-  <h1> Hello Rishi </h1>
+    <Temp />
   );
 }
 
